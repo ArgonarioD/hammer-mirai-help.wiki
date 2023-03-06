@@ -1,1 +1,1 @@
-&copy; 2023 ArgonarioD
+&copy; 2023 ArgonarioD and contributors
